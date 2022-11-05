@@ -21,12 +21,11 @@ User {
 ```
 Фактический размер сущности: 
 
-
-$$12Б + 61Б + 31Б + 31Б + 31Б + 8Б + 11Б + N_R*31Б + 12Б = 197 + 31*N_R, N_R - \text {количество ролей}$$
+$$12Б + 61Б + 31Б + 31Б + 31Б + 8Б + 11Б + N_R*31Б + 12Б = 197 + 31*N_R, N_R - \text{количество ролей}$$
 
 Чистый размер сущности: 
 
-$61Б + 31Б + 31Б + 31Б + 8Б + 11Б + N_R*31Б = 173 + 31*N_R$
+$$61Б + 31Б + 31Б + 31Б + 8Б + 11Б + N_R*31Б = 173 + 31*N_R$$
 
 
 ## AdditionalInformation
@@ -62,7 +61,11 @@ Contacts {
 
 Фактический размер сущности: 
 
-$12Б + 61Б + 256Б + 61Б + N_S * (61Б + 30Б) + N_C * (31Б + 120Б) + N_E * 12Б + N_F * 12Б + N_{Ex} * 12Б + N_{Lang} * 21Б + N_{Sk} * 31Б = 390 + 91*N_S + 151 * N_C + 12*(N_E + N_F + N_{Ex}) + N_{Lang} * 21Б + N_{Sk} * 31Б,  N_S - \text {количество специализаций}, N_C - \text {количество контактов}, N_E - \text {количество образований}, N_F - \text {количество избранных}, N_{Ex} - \text {количество проектов}, N_{Lang} - \text {количество языков}, N_{Sk} - \text {количество навыков}$
+$$12Б + 61Б + 256Б + 61Б + N_S * (61Б + 30Б) + N_C * (31Б + 120Б) + N_E * 12Б + N_F * 12Б + N_{Ex} * 12Б + N_{Lang} * 21Б + N_{Sk} * 31Б =$$ 
+
+$$= 390 + 91*N_S + 151 * N_C + 12*(N_E + N_F + N_{Ex}) + N_{Lang} * 21Б + N_{Sk} * 31Б, N_S - \text {количество специализаций}, N_C - \text {количество контактов},$$ 
+
+$$N_E - \text {количество образований}, N_F - \text {количество избранных}, N_{Ex} - \text {количество проектов}, N_{Lang} - \text {количество языков}, N_{Sk} - \text {количество навыков}$$
 
 Чистый размер сущности: 
 
@@ -737,11 +740,15 @@ $Sk = 1000$ - количество навыков
 
 ### Чистый объем
 
-$S_{Clean} = U * S_{User} + AI * S_{Information} + Exp * S_{Experiences} + Edu * S_{Education} + C * S_{Contacts} + S * S_{Specialty} + F * S_{Favorites} + R * S_{Roles} + UR * S_{Users_Roles} + Lang * S_{Languages} + Sk * S_{Skills} + TS * S_{Technologies} = 5636U + 72860$
+$S_{Clean} = U * S_{User} + AI * S_{Information} + Exp * S_{Experiences} + Edu * S_{Education} + C * S_{Contacts} + S * S_{Specialty} + F * S_{Favorites} + R * S_{Roles} +$
+$+UR * S_{Users_Roles} + Lang * S_{Languages} + Sk * S_{Skills} + TS * S_{Technologies} = 5636U + 72860$
 
 ### Фактический объем
 
-$S_{Fact} = U * S_{User} + AI * S_{Information} + Exp * (S_{Experiences} + S_{Users_Experiences}) + Edu * (S_{Education} + S_{Users_Education}) + C * (S_{Contacts} + S_{Users_Contacts}) + S * (S_{Specialty} + S_{Users_Specialty}) + F * S_{Favorites} + R * S_{Roles} + UR * S_{Users_Roles} + Lang * S_{Languages} + ULang * S_{User_Languages} + Sk * S_{Skills} + USk * S_{User_Skills} + ETS * S_{Experiences_Technologies} + TS * S_{Technologies} = 6571U + 82916$
+$S_{Fact} = U * S_{User} + AI * S_{Information} + Exp * (S_{Experiences} + S_{Users_Experiences}) + Edu * (S_{Education} + S_{Users_Education}) + C * (S_{Contacts} +$ 
+$+S_{Users_Contacts}) + S * (S_{Specialty} + S_{Users_Specialty}) + F * S_{Favorites} + R * S_{Roles} + UR * S_{Users_Roles} + Lang * S_{Languages} + ULang * S_{User_Languages} +$ 
+
+$+ Sk * S_{Skills} + USk * S_{User_Skills} + ETS * S_{Experiences_Technologies} + TS * S_{Technologies} = 6571U + 82916$
 
 ---
 
