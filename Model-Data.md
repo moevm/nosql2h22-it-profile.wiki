@@ -377,6 +377,26 @@ await AdditionalInformationModel.findByIdAndUpdate(user.information, {
 
 ---
 
+## Примеры хранения записей для одного пользователя 
+
+Коллекция User:
+
+![пример хранения user](https://user-images.githubusercontent.com/54901586/200859734-e75d0560-d456-4ead-9c54-4e03b53125cf.jpg)
+
+Коллекция AdditionalInformation:
+
+![пример хранения add information](https://user-images.githubusercontent.com/54901586/200859781-2cb15920-6a52-4fad-a890-71acd1ad3385.jpg)
+
+Коллекция Education:
+
+![пример хранения education](https://user-images.githubusercontent.com/54901586/200859818-b06053e2-2ba1-4fa6-aca8-646a973e207e.jpg)
+
+Коллекция Experience:
+
+![пример хранения experience](https://user-images.githubusercontent.com/54901586/200860387-f8e93c36-2edd-4b2e-b692-6cbdab5cc84e.jpg)
+
+---
+
 ## **Реляционная модель**
 
 ![sql](https://user-images.githubusercontent.com/54901586/200144099-89fb93c0-f2bf-4cb2-ac2f-8eb2e268a583.png)
